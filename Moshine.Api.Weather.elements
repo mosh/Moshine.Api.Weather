@@ -37,13 +37,6 @@
     <GenerateBitcode>True</GenerateBitcode>
     <SimulatorArchitecture>all</SimulatorArchitecture>
   </PropertyGroup>
-  <PropertyGroup Condition=" '$(Target)' == 'Island.Darwin.watchOS' ">
-    <Mode>Island</Mode>
-    <SubMode>Darwin</SubMode>
-    <SDK>watchOS</SDK>
-    <GenerateBitcode>True</GenerateBitcode>
-    <SimulatorArchitecture>all</SimulatorArchitecture>
-  </PropertyGroup>
   <PropertyGroup Condition=" '$(Target)' == 'Island.Linux' ">
     <Mode>Island</Mode>
     <SubMode>Linux</SubMode>
@@ -60,13 +53,6 @@
     <SDK>macOS</SDK>
     <DefaultUses>Foundation;RemObjects.Elements.Linq</DefaultUses>
     <GenerateBitcode>True</GenerateBitcode>
-  </PropertyGroup>
-  <PropertyGroup Condition=" '$(Target)' == 'Toffee.watchOS' ">
-    <Mode>Toffee</Mode>
-    <SubMode>watchOS</SubMode>
-    <DefaultUses>Foundation;RemObjects.Elements.Linq</DefaultUses>
-    <GenerateBitcode>True</GenerateBitcode>
-    <SimulatorArchitecture>all</SimulatorArchitecture>
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="#" />
